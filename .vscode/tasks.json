@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build for_test",
+      "type": "shell",
+      "command": "gcc",
+      "args": ["-g", "for_test.c", "-o", "for_test"],
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}
